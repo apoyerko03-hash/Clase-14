@@ -1,6 +1,7 @@
 import ColorHarmonizer from "./components/Colorharmonizer";
 import ContrastChecker from "./components/ContrastChecker";
 import TrianguloArmonizador from "./components/TrianguloArmonizador";
+import TrianguloColorCambiante from "./components/TrianguloColorCambiante";
 //import TrianguloColorCambiante from "./components/TrianguloColorCambiante";
 
 
@@ -16,7 +17,7 @@ function App() {
       <hr />
       <TrianguloArmonizador />
       <hr />
-
+      <TrianguloColorCambiante />
     </div>
   )
 }

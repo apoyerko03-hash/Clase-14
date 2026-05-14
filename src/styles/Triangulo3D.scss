@@ -42,7 +42,6 @@
   transform-origin: center bottom;
 }
 
-/* Caras laterales */
 .cara-1 {
   transform: translateZ(57.7px) rotateX(19.47deg);
 }
@@ -55,11 +54,10 @@
   transform: rotateY(240deg) translateZ(57.7px) rotateX(19.47deg);
 }
 
-/* Cara de la base */
+
 .cara-4 {
-  transform: rotateX(-90deg) translateZ(86.6px);
-  /* Ajuste para que la base sea un triángulo equilátero también */
-  opacity: 0.95;
+  transform: rotateX(-85deg) translateZ(16.6px);
+  opacity: 0.85;
 }
 
 .controles {
